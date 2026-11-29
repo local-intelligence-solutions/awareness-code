@@ -2754,9 +2754,9 @@
   "c5d4a1b01d27c81d": "Bildbilaga, {name}, {size}",
   "baa023ab89b1e31f": "Otillgänglig kontext, {label}",
   "52a44f36200620d5": "Den här installationen använder rätt arkitektur.",
-  "007ab0ba4a0318eb": "Den här Macen har Apple Silicon, men T3 Code kör fortfarande Intel-versionen under Rosetta. Ladda ned den tillgängliga uppdateringen för att byta till den inbyggda Apple Silicon-versionen.",
-  "0fe3e0e043327f70": "Den här Macen har Apple Silicon, men T3 Code kör fortfarande Intel-versionen under Rosetta. Starta om för att installera den nedladdade Apple Silicon-versionen.",
-  "054fe66b7627aa05": "Den här Macen har Apple Silicon, men T3 Code kör fortfarande Intel-versionen under Rosetta. Nästa appuppdatering ersätter den med den inbyggda Apple Silicon-versionen.",
+  "9a37962ce6c8b50d": "Den här Macen har Apple Silicon, men Awareness Code kör fortfarande Intel-versionen under Rosetta. Ladda ned den tillgängliga uppdateringen för att byta till den inbyggda Apple Silicon-versionen.",
+  "b41c578de8bdad7b": "Den här Macen har Apple Silicon, men Awareness Code kör fortfarande Intel-versionen under Rosetta. Starta om för att installera den nedladdade Apple Silicon-versionen.",
+  "184336050d10877a": "Den här Macen har Apple Silicon, men Awareness Code kör fortfarande Intel-versionen under Rosetta. Nästa appuppdatering ersätter den med den inbyggda Apple Silicon-versionen.",
   "52f309fc7a21cc9d": "Uppdateringen {version} tillämpades inte. Klicka för att försöka igen.",
   "8d78d07244f8b4a1": "Nedladdningen av {version} misslyckades. Klicka för att försöka igen.",
   "2dafe72242295047": "En uppdatering är redo att laddas ned",
@@ -2769,8 +2769,8 @@
   "78a04e0e625c0990": "Uppdateringen misslyckades",
   "c24de5eb69373a55": "Den här {build}-versionen ignorerar {track}-versioner. Granska uppdateringsspåret i Inställningar för att slutföra bytet.",
   "b02ae45a6109c93b": "Uppdaterad",
-  "edcda9e8ee4ccad8": "Installera uppdateringen {version} och starta om T3 Code?\n\nPågående uppgifter avbryts. Se till att du är redo innan du fortsätter.",
-  "02eba0f7cc90f759": "Installera uppdateringen och starta om T3 Code?\n\nPågående uppgifter avbryts. Se till att du är redo innan du fortsätter.",
+  "27f582124bc9d484": "Installera uppdateringen {version} och starta om Awareness Code?\n\nPågående uppgifter avbryts. Se till att du är redo innan du fortsätter.",
+  "3860da2a3523ddf3": "Installera uppdateringen och starta om Awareness Code?\n\nPågående uppgifter avbryts. Se till att du är redo innan du fortsätter.",
   "9ed4d8a1531b9631": "Automatiska uppdateringar är inte tillgängliga i den här versionen.",
   "c8c23435e780a60c": "Uppdateringar är inte tillgängliga",
   "1af5f9767371ffd7": "Sök efter uppdateringar",
@@ -6275,7 +6275,14 @@
   "a0fd24f965eb070b": "Kunde inte importera trådhistorik.",
   "a506c135c2183ac3": "{count, plural, one {{count} mapp} other {{count} mappar}}",
   "efc48b9736a534bc": "nu",
-  "edf393ff951b533a": "Välkommen till T3 Code",
+  "ee8d164144fc4b9d": [
+    "Välkommen till ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
   "3cc77f9daa7eeafd": [
     "Konfigurerar",
     " ",
@@ -6292,12 +6299,17 @@
   ],
   "216ab7514aea1d61": "Starta utan agent",
   "501ce2d99da8bfd1": "Konfigurera en agent för att starta.",
-  "b089e0792d542bed": [
-    "T3 Code samlar in pseudonyma produktanvändningsdata för att förbättra appen. Se",
+  "0e380da24554269d": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " samlar in pseudonyma produktanvändningsdata för att förbättra appen. Se",
     " ",
     {
       "t": "a",
-      "i": 1,
+      "i": 2,
       "c": "integritetspolicyn"
     },
     " för att välja bort det."
@@ -6343,7 +6355,7 @@
     },
     "-historik"
   ],
-  "0070a15f6b693068": "Använd T3 Code på telefonen",
+  "0a7da8b53210bfce": "Anslut från din telefon",
   "37c66042ce1906da": "Skanna med telefonen för att skaffa appen.",
   "1b4364ef89b07f35": "Kunde inte kontrollera T3 Connect.",
   "7b10d40dd15938e5": "Din telefon kan nå den här datorn. Logga in i appen med samma konto.",
@@ -10324,9 +10336,9 @@
   "c424bee294b9f778": "Miljön hanteras av {organization}. Vissa inställningar och funktioner följer dess policy.",
   "82d9538af590f58c": "Se dina agenter, importera projekt och konfigurera din telefon.",
   "6a48fd0a37e725a1": "Juridiskt",
-  "bcbd81fcef7fff67": "Hur vi hanterar dina data, inklusive de pseudonyma produktanvändningsdata som T3 Code samlar in.",
+  "8546bce767907f0a": "Hur vi hanterar dina data, inklusive de pseudonyma produktanvändningsdata som Awareness Code samlar in.",
   "e741b1ab9396053a": "Hur vi hanterar dina data. {telemetryOff}",
-  "0bffbbf4d7f780c0": "Meddelanden för beroenden, resurser och valfria verktyg som T3 Code använder.",
+  "a174f4ec5bf83fc5": "Meddelanden för beroenden, resurser och valfria verktyg som Awareness Code använder.",
   "e39a57514be028e9": "Granska",
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
@@ -12124,7 +12136,7 @@
   "9c73aa0c2e2b4e7d": "Välj kortkommando",
   "300a948f90c4d75c": "Gå tillbaka",
   "2a50e229df85d553": "Gå framåt",
-  "8aa6404c8018ea67": "T3 Code start",
+  "bcdd5a1286c75b62": "{app} start",
   "8e9626aa27cb188a": "Ärenden",
   "9d2fc1003e82feb1": "Användning",
   "20283eb1dd6119f9": "{count, plural, one {{count} bilaga} other {{count} bilagor}}",
@@ -13126,11 +13138,16 @@
   "a7990527035b13c7": "Frågar Cursor om kontots användning med API-nyckeln du gav T3 Code.",
   "dd05e52097323d6a": "Läser sessionshistoriken.",
   "1c90379ba4454864": "Visa även min användningsstatistik från dessa agenter, vilket kan läsa deras inloggning för att kontrollera gränser",
-  "16d657e5243b12c1": [
-    "T3 Code kan läsa din sessionshistorik från ",
+  "122bee4c2138b61b": [
     {
       "i": 1,
       "k": "_gt_value_1",
+      "v": "v"
+    },
+    " kan läsa din sessionshistorik från ",
+    {
+      "i": 2,
+      "k": "_gt_value_2",
       "v": "v"
     },
     " för att hitta mapparna du arbetat i och deras git-remotes."

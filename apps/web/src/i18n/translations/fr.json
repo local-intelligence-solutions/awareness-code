@@ -2754,9 +2754,9 @@
   "c5d4a1b01d27c81d": "Image jointe, {name}, {size}",
   "baa023ab89b1e31f": "Contexte indisponible, {label}",
   "52a44f36200620d5": "Cette installation utilise la bonne architecture.",
-  "007ab0ba4a0318eb": "Ce Mac est équipé d’Apple Silicon, mais T3 Code exécute encore la version Intel sous Rosetta. Téléchargez la mise à jour disponible pour passer à la version native Apple Silicon.",
-  "0fe3e0e043327f70": "Ce Mac est équipé d’Apple Silicon, mais T3 Code exécute encore la version Intel sous Rosetta. Redémarrez pour installer la version Apple Silicon téléchargée.",
-  "054fe66b7627aa05": "Ce Mac est équipé d’Apple Silicon, mais T3 Code exécute encore la version Intel sous Rosetta. La prochaine mise à jour de l’app la remplacera par la version native Apple Silicon.",
+  "9a37962ce6c8b50d": "Ce Mac est équipé d’Apple Silicon, mais Awareness Code exécute encore la version Intel sous Rosetta. Téléchargez la mise à jour disponible pour passer à la version native Apple Silicon.",
+  "b41c578de8bdad7b": "Ce Mac est équipé d’Apple Silicon, mais Awareness Code exécute encore la version Intel sous Rosetta. Redémarrez pour installer la version Apple Silicon téléchargée.",
+  "184336050d10877a": "Ce Mac est équipé d’Apple Silicon, mais Awareness Code exécute encore la version Intel sous Rosetta. La prochaine mise à jour de l’app la remplacera par la version native Apple Silicon.",
   "52f309fc7a21cc9d": "La mise à jour {version} ne s’est pas appliquée. Cliquez pour réessayer.",
   "8d78d07244f8b4a1": "Échec du téléchargement de {version}. Cliquez pour réessayer.",
   "2dafe72242295047": "Mise à jour disponible, prête à être téléchargée",
@@ -2769,8 +2769,8 @@
   "78a04e0e625c0990": "Échec de la mise à jour",
   "c24de5eb69373a55": "Cette version {build} ignore les versions {track}. Vérifiez le canal de mise à jour dans les Réglages pour terminer le changement.",
   "b02ae45a6109c93b": "À jour",
-  "edcda9e8ee4ccad8": "Installer la mise à jour {version} et redémarrer T3 Code ?\n\nToutes les tâches en cours seront interrompues. Assurez-vous d’être prêt avant de continuer.",
-  "02eba0f7cc90f759": "Installer la mise à jour et redémarrer T3 Code ?\n\nToutes les tâches en cours seront interrompues. Assurez-vous d’être prêt avant de continuer.",
+  "27f582124bc9d484": "Installer la mise à jour {version} et redémarrer Awareness Code ?\n\nToutes les tâches en cours seront interrompues. Assurez-vous d’être prêt avant de continuer.",
+  "3860da2a3523ddf3": "Installer la mise à jour et redémarrer Awareness Code ?\n\nToutes les tâches en cours seront interrompues. Assurez-vous d’être prêt avant de continuer.",
   "9ed4d8a1531b9631": "Les mises à jour automatiques ne sont pas disponibles dans cette version.",
   "c8c23435e780a60c": "Mises à jour indisponibles",
   "1af5f9767371ffd7": "Rechercher des mises à jour",
@@ -6275,7 +6275,14 @@
   "a0fd24f965eb070b": "Impossible d’importer l’historique des fils.",
   "a506c135c2183ac3": "{count, plural, one {{count} dossier} other {{count} dossiers}}",
   "efc48b9736a534bc": "maintenant",
-  "edf393ff951b533a": "Bienvenue dans T3 Code",
+  "ee8d164144fc4b9d": [
+    "Bienvenue dans ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
   "3cc77f9daa7eeafd": [
     "Configuration de",
     " ",
@@ -6292,12 +6299,17 @@
   ],
   "216ab7514aea1d61": "Commencer sans agent",
   "501ce2d99da8bfd1": "Configurez un agent pour commencer.",
-  "b089e0792d542bed": [
-    "T3 Code collecte des données d’utilisation du produit pseudonymisées pour améliorer l’app. Pour vous désinscrire, consultez la",
+  "0e380da24554269d": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " collecte des données d’utilisation du produit pseudonymisées pour améliorer l’app. Pour vous désinscrire, consultez la",
     " ",
     {
       "t": "a",
-      "i": 1,
+      "i": 2,
       "c": "politique de confidentialité"
     },
     "."
@@ -6342,7 +6354,7 @@
       "v": "v"
     }
   ],
-  "0070a15f6b693068": "Utilisez T3 Code sur votre téléphone",
+  "0a7da8b53210bfce": "Se connecter depuis votre téléphone",
   "37c66042ce1906da": "Scannez avec votre téléphone pour obtenir l’app.",
   "1b4364ef89b07f35": "Impossible de vérifier T3 Connect.",
   "7b10d40dd15938e5": "Votre téléphone peut joindre cet ordinateur. Connectez-vous à l’app avec le même compte.",
@@ -10316,9 +10328,9 @@
   "c424bee294b9f778": "Cet environnement est géré par {organization}. Certains paramètres et fonctionnalités suivent sa politique.",
   "82d9538af590f58c": "Voyez vos agents, importez des projets et configurez votre téléphone.",
   "6a48fd0a37e725a1": "Mentions légales",
-  "bcbd81fcef7fff67": "Comment nous traitons vos données, y compris les données d’utilisation du produit pseudonymisées collectées par T3 Code.",
+  "8546bce767907f0a": "Comment nous traitons vos données, y compris les données d’utilisation du produit pseudonymisées collectées par Awareness Code.",
   "e741b1ab9396053a": "Comment nous traitons vos données. {telemetryOff}",
-  "0bffbbf4d7f780c0": "Mentions relatives aux dépendances, ressources et outils facultatifs utilisés par T3 Code.",
+  "a174f4ec5bf83fc5": "Mentions relatives aux dépendances, ressources et outils facultatifs utilisés par Awareness Code.",
   "e39a57514be028e9": "Consulter",
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
@@ -12116,7 +12128,7 @@
   "9c73aa0c2e2b4e7d": "Choisir un raccourci",
   "300a948f90c4d75c": "Revenir en arrière",
   "2a50e229df85d553": "Avancer",
-  "8aa6404c8018ea67": "Accueil T3 Code",
+  "bcdd5a1286c75b62": "Accueil {app}",
   "8e9626aa27cb188a": "Tickets",
   "9d2fc1003e82feb1": "Utilisation",
   "20283eb1dd6119f9": "{count, plural, one {{count} pièce jointe} other {{count} pièces jointes}}",
@@ -13119,11 +13131,16 @@
   "a7990527035b13c7": "Demande à Cursor l’utilisation de votre compte, avec la clé d’API fournie à T3 Code.",
   "dd05e52097323d6a": "Lit son historique de sessions.",
   "1c90379ba4454864": "Afficher aussi mes statistiques d’utilisation de ces agents, ce qui peut lire leur connexion pour vérifier les limites",
-  "16d657e5243b12c1": [
-    "T3 Code peut lire votre historique de sessions ",
+  "122bee4c2138b61b": [
     {
       "i": 1,
       "k": "_gt_value_1",
+      "v": "v"
+    },
+    " peut lire votre historique de sessions ",
+    {
+      "i": 2,
+      "k": "_gt_value_2",
       "v": "v"
     },
     " pour trouver les dossiers dans lesquels vous avez travaillé et leurs remotes git."

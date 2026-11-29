@@ -2758,9 +2758,9 @@
   "c5d4a1b01d27c81d": "图片附件，{name}，{size}",
   "baa023ab89b1e31f": "不可用的上下文：{label}",
   "52a44f36200620d5": "当前安装使用了正确的架构。",
-  "007ab0ba4a0318eb": "这台 Mac 使用 Apple Silicon，但 T3 Code 仍以 Rosetta 运行 Intel 版本。下载可用更新即可切换到原生的 Apple Silicon 版本。",
-  "0fe3e0e043327f70": "这台 Mac 使用 Apple Silicon，但 T3 Code 仍以 Rosetta 运行 Intel 版本。重启即可安装已下载的 Apple Silicon 版本。",
-  "054fe66b7627aa05": "这台 Mac 使用 Apple Silicon，但 T3 Code 仍以 Rosetta 运行 Intel 版本。下次应用更新会将其替换为原生的 Apple Silicon 版本。",
+  "9a37962ce6c8b50d": "这台 Mac 使用 Apple Silicon，但 Awareness Code 仍以 Rosetta 运行 Intel 版本。下载可用更新即可切换到原生的 Apple Silicon 版本。",
+  "b41c578de8bdad7b": "这台 Mac 使用 Apple Silicon，但 Awareness Code 仍以 Rosetta 运行 Intel 版本。重启即可安装已下载的 Apple Silicon 版本。",
+  "184336050d10877a": "这台 Mac 使用 Apple Silicon，但 Awareness Code 仍以 Rosetta 运行 Intel 版本。下次应用更新会将其替换为原生的 Apple Silicon 版本。",
   "52f309fc7a21cc9d": "更新 {version} 未生效。点击重试。",
   "8d78d07244f8b4a1": "下载 {version} 失败。点击重试。",
   "2dafe72242295047": "有可下载的更新",
@@ -2773,8 +2773,8 @@
   "78a04e0e625c0990": "更新失败",
   "c24de5eb69373a55": "此 {build} 版本会忽略 {track} 版本。请在设置中检查更新通道以完成切换。",
   "b02ae45a6109c93b": "已是最新版本",
-  "edcda9e8ee4ccad8": "安装更新 {version} 并重启 T3 Code？\n\n正在运行的任务会被中断。请确认已准备好再继续。",
-  "02eba0f7cc90f759": "安装更新并重启 T3 Code？\n\n正在运行的任务会被中断。请确认已准备好再继续。",
+  "27f582124bc9d484": "安装更新 {version} 并重启 Awareness Code？\n\n正在运行的任务会被中断。请确认已准备好再继续。",
+  "3860da2a3523ddf3": "安装更新并重启 Awareness Code？\n\n正在运行的任务会被中断。请确认已准备好再继续。",
   "9ed4d8a1531b9631": "此版本不支持自动更新。",
   "c8c23435e780a60c": "更新不可用",
   "1af5f9767371ffd7": "检查更新",
@@ -6280,7 +6280,14 @@
   "a0fd24f965eb070b": "无法导入会话历史。",
   "a506c135c2183ac3": "{count, plural, other {{count} 个文件夹}}",
   "efc48b9736a534bc": "刚刚",
-  "edf393ff951b533a": "欢迎使用 T3 Code",
+  "ee8d164144fc4b9d": [
+    "欢迎使用 ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
   "3cc77f9daa7eeafd": [
     "正在设置",
     " ",
@@ -6297,12 +6304,17 @@
   ],
   "216ab7514aea1d61": "不使用智能体直接开始",
   "501ce2d99da8bfd1": "设置一个智能体即可开始。",
-  "b089e0792d542bed": [
-    "T3 Code 会收集假名化产品使用数据以改进应用。如需退出，请参阅",
+  "0e380da24554269d": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " 会收集假名化产品使用数据以改进应用。如需退出，请参阅",
     " ",
     {
       "t": "a",
-      "i": 1,
+      "i": 2,
       "c": "隐私政策"
     },
     "。"
@@ -6348,7 +6360,7 @@
     },
     " 历史记录"
   ],
-  "0070a15f6b693068": "在手机上使用 T3 Code",
+  "0a7da8b53210bfce": "透過手機連線",
   "37c66042ce1906da": "用手机扫码获取应用。",
   "1b4364ef89b07f35": "无法检查 T3 Connect。",
   "7b10d40dd15938e5": "你的手机可以访问这台电脑。请在应用中登录同一账号。",
@@ -10331,9 +10343,9 @@
   "c424bee294b9f778": "此环境由 {organization} 管理，部分设置和功能遵循其策略。",
   "82d9538af590f58c": "查看你的智能体、导入项目并设置手机。",
   "6a48fd0a37e725a1": "法律信息",
-  "bcbd81fcef7fff67": "我们如何处理你的数据，包括 T3 Code 收集的假名化产品使用数据。",
+  "8546bce767907f0a": "我们如何处理你的数据，包括 Awareness Code 收集的假名化产品使用数据。",
   "e741b1ab9396053a": "我们如何处理你的数据。{telemetryOff}",
-  "0bffbbf4d7f780c0": "T3 Code 使用的依赖项、素材和可选工具的声明。",
+  "a174f4ec5bf83fc5": "Awareness Code 使用的依赖项、素材和可选工具的声明。",
   "e39a57514be028e9": "查看",
   "7c0512387c3a42ea": "稳定版",
   "3476687eaa175b32": "Nightly 版",
@@ -12140,7 +12152,7 @@
   "9c73aa0c2e2b4e7d": "选择快捷键",
   "300a948f90c4d75c": "后退",
   "2a50e229df85d553": "前进",
-  "8aa6404c8018ea67": "T3 Code 首页",
+  "bcdd5a1286c75b62": "{app} 首页",
   "8e9626aa27cb188a": "issue",
   "9d2fc1003e82feb1": "用量",
   "20283eb1dd6119f9": "{count, plural, other {{count} 个附件}}",
@@ -13133,11 +13145,16 @@
   "a7990527035b13c7": "使用你提供给 T3 Code 的 API 密钥，向 Cursor 查询你账户的用量。",
   "dd05e52097323d6a": "读取其会话历史。",
   "1c90379ba4454864": "同时显示这些代理的用量统计（可能会读取其登录信息以查询限额）",
-  "16d657e5243b12c1": [
-    "T3 Code 可以读取你的 ",
+  "122bee4c2138b61b": [
     {
       "i": 1,
       "k": "_gt_value_1",
+      "v": "v"
+    },
+    " 可以读取你的 ",
+    {
+      "i": 2,
+      "k": "_gt_value_2",
       "v": "v"
     },
     " 会话历史，以找到你工作过的文件夹及其 git 远程仓库。"

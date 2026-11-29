@@ -2754,9 +2754,9 @@
   "c5d4a1b01d27c81d": "Załącznik obrazu, {name}, {size}",
   "baa023ab89b1e31f": "Niedostępny kontekst, {label}",
   "52a44f36200620d5": "Ta instalacja używa poprawnej architektury.",
-  "007ab0ba4a0318eb": "Ten Mac ma Apple Silicon, ale T3 Code nadal uruchamia wersję Intel pod Rosettą. Pobierz dostępną aktualizację, aby przełączyć się na natywną wersję Apple Silicon.",
-  "0fe3e0e043327f70": "Ten Mac ma Apple Silicon, ale T3 Code nadal uruchamia wersję Intel pod Rosettą. Uruchom ponownie, aby zainstalować pobraną wersję Apple Silicon.",
-  "054fe66b7627aa05": "Ten Mac ma Apple Silicon, ale T3 Code nadal uruchamia wersję Intel pod Rosettą. Następna aktualizacja aplikacji zastąpi ją natywną wersją Apple Silicon.",
+  "9a37962ce6c8b50d": "Ten Mac ma Apple Silicon, ale Awareness Code nadal uruchamia wersję Intel pod Rosettą. Pobierz dostępną aktualizację, aby przełączyć się na natywną wersję Apple Silicon.",
+  "b41c578de8bdad7b": "Ten Mac ma Apple Silicon, ale Awareness Code nadal uruchamia wersję Intel pod Rosettą. Uruchom ponownie, aby zainstalować pobraną wersję Apple Silicon.",
+  "184336050d10877a": "Ten Mac ma Apple Silicon, ale Awareness Code nadal uruchamia wersję Intel pod Rosettą. Następna aktualizacja aplikacji zastąpi ją natywną wersją Apple Silicon.",
   "52f309fc7a21cc9d": "Aktualizacja {version} nie została zastosowana. Kliknij, aby ponowić.",
   "8d78d07244f8b4a1": "Pobieranie {version} nie powiodło się. Kliknij, aby ponowić.",
   "2dafe72242295047": "Dostępna aktualizacja gotowa do pobrania",
@@ -2769,8 +2769,8 @@
   "78a04e0e625c0990": "Aktualizacja nie powiodła się",
   "c24de5eb69373a55": "Ta wersja {build} ignoruje wydania {track}. Sprawdź tor aktualizacji w Ustawieniach, aby zakończyć przełączanie.",
   "b02ae45a6109c93b": "Aktualne",
-  "edcda9e8ee4ccad8": "Zainstalować aktualizację {version} i ponownie uruchomić T3 Code?\n\nWszelkie uruchomione zadania zostaną przerwane. Upewnij się, że jesteś gotowy, zanim kontynuujesz.",
-  "02eba0f7cc90f759": "Zainstalować aktualizację i ponownie uruchomić T3 Code?\n\nWszelkie uruchomione zadania zostaną przerwane. Upewnij się, że jesteś gotowy, zanim kontynuujesz.",
+  "27f582124bc9d484": "Zainstalować aktualizację {version} i ponownie uruchomić Awareness Code?\n\nWszelkie uruchomione zadania zostaną przerwane. Upewnij się, że jesteś gotowy, zanim kontynuujesz.",
+  "3860da2a3523ddf3": "Zainstalować aktualizację i ponownie uruchomić Awareness Code?\n\nWszelkie uruchomione zadania zostaną przerwane. Upewnij się, że jesteś gotowy, zanim kontynuujesz.",
   "9ed4d8a1531b9631": "Automatyczne aktualizacje nie są dostępne w tej wersji.",
   "c8c23435e780a60c": "Aktualizacje niedostępne",
   "1af5f9767371ffd7": "Sprawdź aktualizacje",
@@ -6276,7 +6276,14 @@
   "a0fd24f965eb070b": "Nie udało się zaimportować historii wątków.",
   "a506c135c2183ac3": "{count, plural, one {{count} folder} few {{count} foldery} many {{count} folderów} other {{count} folderów}}",
   "efc48b9736a534bc": "teraz",
-  "edf393ff951b533a": "Witamy w T3 Code",
+  "ee8d164144fc4b9d": [
+    "Witamy w ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
   "3cc77f9daa7eeafd": [
     "Konfigurowanie",
     " ",
@@ -6293,12 +6300,17 @@
   ],
   "216ab7514aea1d61": "Rozpocznij bez agenta",
   "501ce2d99da8bfd1": "Aby rozpocząć, skonfiguruj jednego agenta.",
-  "b089e0792d542bed": [
-    "T3 Code zbiera pseudonimowe dane o użytkowaniu produktu, aby ulepszać aplikację. Jak z tego zrezygnować, opisuje",
+  "0e380da24554269d": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " zbiera pseudonimowe dane o użytkowaniu produktu, aby ulepszać aplikację. Jak z tego zrezygnować, opisuje",
     " ",
     {
       "t": "a",
-      "i": 1,
+      "i": 2,
       "c": "polityka prywatności"
     },
     "."
@@ -6344,7 +6356,7 @@
     },
     " "
   ],
-  "0070a15f6b693068": "Korzystaj z T3 Code na telefonie",
+  "0a7da8b53210bfce": "Połącz się z telefonu",
   "37c66042ce1906da": "Zeskanuj telefonem, aby pobrać aplikację.",
   "1b4364ef89b07f35": "Nie udało się sprawdzić T3 Connect.",
   "7b10d40dd15938e5": "Twój telefon ma dostęp do tego komputera. Zaloguj się do aplikacji tym samym kontem.",
@@ -10325,9 +10337,9 @@
   "c424bee294b9f778": "To środowisko jest zarządzane przez {organization}. Niektóre ustawienia i funkcje podlegają jej zasadom.",
   "82d9538af590f58c": "Zobacz swoje agenty, zaimportuj projekty i skonfiguruj telefon.",
   "6a48fd0a37e725a1": "Informacje prawne",
-  "bcbd81fcef7fff67": "Jak postępujemy z Twoimi danymi, w tym z pseudonimowymi danymi o użytkowaniu produktu, które zbiera T3 Code.",
+  "8546bce767907f0a": "Jak postępujemy z Twoimi danymi, w tym z pseudonimowymi danymi o użytkowaniu produktu, które zbiera Awareness Code.",
   "e741b1ab9396053a": "Jak przetwarzamy Twoje dane. {telemetryOff}",
-  "0bffbbf4d7f780c0": "Uwagi o zależnościach, zasobach i opcjonalnych narzędziach używanych przez T3 Code.",
+  "a174f4ec5bf83fc5": "Uwagi o zależnościach, zasobach i opcjonalnych narzędziach używanych przez Awareness Code.",
   "e39a57514be028e9": "Przegląd",
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
@@ -12125,7 +12137,7 @@
   "9c73aa0c2e2b4e7d": "Wybierz skrót",
   "300a948f90c4d75c": "Wstecz",
   "2a50e229df85d553": "Do przodu",
-  "8aa6404c8018ea67": "Strona główna T3 Code",
+  "bcdd5a1286c75b62": "Strona główna {app}",
   "8e9626aa27cb188a": "Zgłoszenia",
   "9d2fc1003e82feb1": "Użycie",
   "20283eb1dd6119f9": "{count, plural, one {{count} załącznik} few {{count} załączniki} many {{count} załączników} other {{count} załączników}}",
@@ -13127,11 +13139,16 @@
   "a7990527035b13c7": "Pyta Cursor o użycie Twojego konta przy użyciu klucza API podanego w T3 Code.",
   "dd05e52097323d6a": "Odczytuje historię sesji.",
   "1c90379ba4454864": "Pokaż też moje statystyki użycia z tych agentów, co może odczytać ich dane logowania w celu sprawdzenia limitów",
-  "16d657e5243b12c1": [
-    "T3 Code może odczytać historię sesji ",
+  "122bee4c2138b61b": [
     {
       "i": 1,
       "k": "_gt_value_1",
+      "v": "v"
+    },
+    " może odczytać historię sesji ",
+    {
+      "i": 2,
+      "k": "_gt_value_2",
       "v": "v"
     },
     ", aby znaleźć foldery, w których pracowano, oraz ich zdalne repozytoria git."

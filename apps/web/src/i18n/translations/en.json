@@ -2754,9 +2754,9 @@
   "c5d4a1b01d27c81d": "Image attachment, {name}, {size}",
   "baa023ab89b1e31f": "Unavailable context, {label}",
   "52a44f36200620d5": "This install is using the correct architecture.",
-  "007ab0ba4a0318eb": "This Mac has Apple Silicon, but T3 Code is still running the Intel build under Rosetta. Download the available update to switch to the native Apple Silicon build.",
-  "0fe3e0e043327f70": "This Mac has Apple Silicon, but T3 Code is still running the Intel build under Rosetta. Restart to install the downloaded Apple Silicon build.",
-  "054fe66b7627aa05": "This Mac has Apple Silicon, but T3 Code is still running the Intel build under Rosetta. The next app update will replace it with the native Apple Silicon build.",
+  "9a37962ce6c8b50d": "This Mac has Apple Silicon, but Awareness Code is still running the Intel build under Rosetta. Download the available update to switch to the native Apple Silicon build.",
+  "b41c578de8bdad7b": "This Mac has Apple Silicon, but Awareness Code is still running the Intel build under Rosetta. Restart to install the downloaded Apple Silicon build.",
+  "184336050d10877a": "This Mac has Apple Silicon, but Awareness Code is still running the Intel build under Rosetta. The next app update will replace it with the native Apple Silicon build.",
   "52f309fc7a21cc9d": "Update {version} did not apply. Click to retry.",
   "8d78d07244f8b4a1": "Download failed for {version}. Click to retry.",
   "2dafe72242295047": "Update available ready to download",
@@ -2769,8 +2769,8 @@
   "78a04e0e625c0990": "Update failed",
   "c24de5eb69373a55": "This {build} build ignores {track} releases. Review the update track in Settings to finish the switch.",
   "b02ae45a6109c93b": "Up to date",
-  "edcda9e8ee4ccad8": "Install update {version} and restart T3 Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing.",
-  "02eba0f7cc90f759": "Install update and restart T3 Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing.",
+  "27f582124bc9d484": "Install update {version} and restart Awareness Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing.",
+  "3860da2a3523ddf3": "Install update and restart Awareness Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing.",
   "9ed4d8a1531b9631": "Automatic updates are not available in this build.",
   "c8c23435e780a60c": "Updates unavailable",
   "1af5f9767371ffd7": "Check for updates",
@@ -6276,7 +6276,14 @@
   "a0fd24f965eb070b": "Could not import thread history.",
   "a506c135c2183ac3": "{count, plural, one {{count} folder} other {{count} folders}}",
   "efc48b9736a534bc": "now",
-  "edf393ff951b533a": "Welcome to T3 Code",
+  "ee8d164144fc4b9d": [
+    "Welcome to ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
   "3cc77f9daa7eeafd": [
     "Setting up",
     " ",
@@ -6293,12 +6300,17 @@
   ],
   "216ab7514aea1d61": "Start without an agent",
   "501ce2d99da8bfd1": "Set up one agent to start.",
-  "b089e0792d542bed": [
-    "T3 Code collects pseudonymous product usage data to improve the app. To opt out, see the",
+  "0e380da24554269d": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " collects pseudonymous product usage data to improve the app. To opt out, see the",
     " ",
     {
       "t": "a",
-      "i": 1,
+      "i": 2,
       "c": "privacy policy"
     },
     "."
@@ -6344,7 +6356,7 @@
     },
     " history"
   ],
-  "0070a15f6b693068": "Use T3 Code on your phone",
+  "0a7da8b53210bfce": "Connect from your phone",
   "37c66042ce1906da": "Scan with your phone to get the app.",
   "1b4364ef89b07f35": "Could not check T3 Connect.",
   "7b10d40dd15938e5": "Your phone can reach this computer. Sign in to the app with the same account.",
@@ -10325,9 +10337,9 @@
   "c424bee294b9f778": "This environment is managed by {organization}. Some settings and features follow its policy.",
   "82d9538af590f58c": "See your agents, import projects, and set up your phone.",
   "6a48fd0a37e725a1": "Legal",
-  "bcbd81fcef7fff67": "How we handle your data, including the pseudonymous product usage data T3 Code collects.",
+  "8546bce767907f0a": "How we handle your data, including the pseudonymous product usage data Awareness Code collects.",
   "e741b1ab9396053a": "How we handle your data. {telemetryOff}",
-  "0bffbbf4d7f780c0": "Notices for dependencies, assets, and optional tools used by T3 Code.",
+  "a174f4ec5bf83fc5": "Notices for dependencies, assets, and optional tools used by Awareness Code.",
   "e39a57514be028e9": "Review",
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
@@ -12125,7 +12137,7 @@
   "9c73aa0c2e2b4e7d": "Choose shortcut",
   "300a948f90c4d75c": "Go back",
   "2a50e229df85d553": "Go forward",
-  "8aa6404c8018ea67": "T3 Code home",
+  "bcdd5a1286c75b62": "{app} home",
   "8e9626aa27cb188a": "Issues",
   "9d2fc1003e82feb1": "Usage",
   "20283eb1dd6119f9": "{count, plural, one {{count} attachment} other {{count} attachments}}",
@@ -13127,11 +13139,16 @@
   "a7990527035b13c7": "Asks Cursor for your account's usage, using the API key you gave T3 Code.",
   "dd05e52097323d6a": "Reads its session history.",
   "1c90379ba4454864": "Also show my usage stats from these agents, which can read their sign-in to check limits",
-  "16d657e5243b12c1": [
-    "T3 Code can read your ",
+  "122bee4c2138b61b": [
     {
       "i": 1,
       "k": "_gt_value_1",
+      "v": "v"
+    },
+    " can read your ",
+    {
+      "i": 2,
+      "k": "_gt_value_2",
       "v": "v"
     },
     " session history to find the folders you worked in, and their git remotes."
